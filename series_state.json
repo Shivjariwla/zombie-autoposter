@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Girlfriend Hides Boyfriend's Success on Social Media",
+  "pillar": "Dating, Loyalty & Modern Relationship Heartbreak/Karma",
+  "setting": "restaurant",
+  "role_a": "Girl",
+  "role_b": "Boy",
+  "gen_a": "F",
+  "gen_b": "M",
+  "voice_pair": [
+    "af_heart",
+    "am_puck"
+  ],
+  "theme": {
+    "wall": "#F3F0FA",
+    "floor": "#E2DCF2",
+    "accent_a": "#7C3AED",
+    "accent_b": "#059669"
+  },
+  "caption_hook": "When bae hides your wins",
+  "current_part": 1,
+  "total_parts": 5,
+  "history_scripts": [
+    "I'm just protecting you from drama online By hiding my promotions, my accomplishments? You're being too sensitive, it's just social media Just social media? You're erasing my hard work Look, I didn't mean to hurt your feelings... Honestly, I deserve better than to be hidden So you're breaking up with me over this? No, I'm just getting started What does that even mean? You'll see, just wait and watch"
+  ],
+  "last_line": "You'll see, just wait and watch"
 }
