@@ -1,30 +1,3 @@
 {
-  "active": true,
-  "topic": "Girlfriend Hides Boyfriend's Success on Social Media",
-  "pillar": "Dating, Loyalty & Modern Relationship Heartbreak/Karma",
-  "setting": "restaurant",
-  "role_a": "Girl",
-  "role_b": "Boy",
-  "gen_a": "F",
-  "gen_b": "M",
-  "voice_pair": [
-    "af_heart",
-    "am_puck"
-  ],
-  "theme": {
-    "wall": "#F3F0FA",
-    "floor": "#E2DCF2",
-    "accent_a": "#7C3AED",
-    "accent_b": "#059669"
-  },
-  "caption_hook": "When bae hides your wins",
-  "current_part": 4,
-  "total_parts": 5,
-  "history_scripts": [
-    "I'm just protecting you from drama online By hiding my promotions, my accomplishments? You're being too sensitive, it's just social media Just social media? You're erasing my hard work Look, I didn't mean to hurt your feelings... Honestly, I deserve better than to be hidden So you're breaking up with me over this? No, I'm just getting started What does that even mean? You'll see, just wait and watch",
-    "You think you're so smart, don't you? I just want to be seen, to be proud Proud of what, your little accomplishments? They're not little to me, they're everything You're so sensitive, it's really cute Cute? You think my feelings are cute? I didn't mean it like that, calm down No, I won't calm down, what's going on with you? Nothing, just tired of your drama My drama? You're the one hiding me",
-    "You're really going to play dumb about this? I'm not playing dumb, I just didn't think it was a big deal Not a big deal? My achievements are everything to me I know, I just didn't want the drama that comes with it Drama? You mean like your friends' constant questions about us? Maybe I was trying to avoid their judgment about you Judgment about me? What's wrong with me? Nothing's wrong with you, but my friends can be harsh Harsh? That's rich coming from you What's that supposed to mean? It means you're one to talk about harsh when you're hiding me from the world",
-    "You're really going to lecture me about being harsh? I'm just saying, your actions speak louder than words So now you're a relationship expert? I know what I deserve, and it's not to be hidden Fine, have it your way, post everything online It's not just about posting, it's about being proud of me Oh, I'm proud of you, I just don't want to brag Brag? You're not even acknowledging my existence online Maybe I was trying to protect you from something Protect me? From what? The truth about us?"
-  ],
-  "last_line": "Protect me? From what? The truth about us?"
+  "active": false
 }
