@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Boss Demands Employee's Personal Project Files",
+  "pillar": "Workplace Disrespect & Quiet Standing-Up-For-Yourself Saga",
+  "setting": "office",
+  "role_a": "Boss",
+  "role_b": "Employee",
+  "gen_a": "M",
+  "gen_b": "F",
+  "voice_pair": [
+    "am_michael",
+    "af_heart"
+  ],
+  "theme": {
+    "wall": "#FDF6EC",
+    "floor": "#EDE0CE",
+    "accent_a": "#D97706",
+    "accent_b": "#0F766E"
+  },
+  "caption_hook": "Standing up to unfair demands",
+  "current_part": 1,
+  "total_parts": 5,
+  "history_scripts": [
+    "I need those project files, now Uh, I'm not sure that's okay... Just hand them over, it's company property But I worked on that in my free time... Free time? You're always on the clock That's not how it works, look... Just give me the files, or else Or else what? You'll fire me? How dare you, I'm your superior Not when it comes to my personal work, I'm walking out"
+  ],
+  "last_line": "Not when it comes to my personal work, I'm walking out"
 }
