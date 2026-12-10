@@ -1,30 +1,3 @@
 {
-  "active": true,
-  "topic": "Boss Demands Employee's Personal Project Files",
-  "pillar": "Workplace Disrespect & Quiet Standing-Up-For-Yourself Saga",
-  "setting": "office",
-  "role_a": "Boss",
-  "role_b": "Employee",
-  "gen_a": "M",
-  "gen_b": "F",
-  "voice_pair": [
-    "am_michael",
-    "af_heart"
-  ],
-  "theme": {
-    "wall": "#FDF6EC",
-    "floor": "#EDE0CE",
-    "accent_a": "#D97706",
-    "accent_b": "#0F766E"
-  },
-  "caption_hook": "Standing up to unfair demands",
-  "current_part": 4,
-  "total_parts": 5,
-  "history_scripts": [
-    "I need those project files, now Uh, I'm not sure that's okay... Just hand them over, it's company property But I worked on that in my free time... Free time? You're always on the clock That's not how it works, look... Just give me the files, or else Or else what? You'll fire me? How dare you, I'm your superior Not when it comes to my personal work, I'm walking out",
-    "You can't just walk out on me Watch me You'll regret this, I'll make sure I'm shaking in my boots This isn't a joke, it's your career You're the one who doesn't get it What are you talking about? My project... it's all I have left of him Him? Who are you talking about? My brother, my project is his legacy",
-    "What does that have to do with anything? Everything, he was my collaborator Save the sob story for someone else You have no idea what you're asking for I'm asking for company property, that's all You really think that's all this is about? What else could it possibly be about? My brother... he passed away working on that project I... didn't know that Now you understand why I won't give it up",
-    "You're still not going to give them up? No, they're all I have left of him This is ridiculous, it's just code You have no idea what it means to me I'm sure it's very sentimental You know nothing about sentiment Wait, I just got a call from HR What did they say? It seems your brother's death wasn't an accident What are you talking about? The company is being sued for negligence"
-  ],
-  "last_line": "The company is being sued for negligence"
+  "active": false
 }
