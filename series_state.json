@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Boyfriend Exploits Girlfriend's Credit Score",
+  "pillar": "Dating, Loyalty & Modern Relationship Heartbreak/Karma",
+  "setting": "restaurant",
+  "role_a": "Him",
+  "role_b": "Her",
+  "gen_a": "M",
+  "gen_b": "F",
+  "voice_pair": [
+    "am_fenrir",
+    "af_heart"
+  ],
+  "theme": {
+    "wall": "#FDF6EC",
+    "floor": "#EDE0CE",
+    "accent_a": "#D97706",
+    "accent_b": "#0F766E"
+  },
+  "caption_hook": "Credit score betrayal",
+  "current_part": 1,
+  "total_parts": 4,
+  "history_scripts": [
+    "I'm getting us a new apartment How did you qualify for it? Uh, my credit score... is fine No, it's not - I know your score Well, maybe I've been working on it You used mine, didn't you? What if I did? It's for us I'm done - I need to re-evaluate us So now you're just going to leave? I'm just getting started - wait and see"
+  ],
+  "last_line": "I'm just getting started - wait and see"
 }
