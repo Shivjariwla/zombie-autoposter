@@ -18,11 +18,12 @@
     "accent_b": "#0F766E"
   },
   "caption_hook": "Credit score betrayal",
-  "current_part": 2,
+  "current_part": 3,
   "total_parts": 4,
   "history_scripts": [
     "I'm getting us a new apartment How did you qualify for it? Uh, my credit score... is fine No, it's not - I know your score Well, maybe I've been working on it You used mine, didn't you? What if I did? It's for us I'm done - I need to re-evaluate us So now you're just going to leave? I'm just getting started - wait and see",
-    "You're overreacting, it's just a credit score Just a credit score? You lied to me I did it for us, for our future Our future? You mean your future I'm trying to provide for you Provide for me? By stealing my identity? It wasn't stealing, I just borrowed it Borrowed it? Without my permission? I can explain No, you can't. I need space"
+    "You're overreacting, it's just a credit score Just a credit score? You lied to me I did it for us, for our future Our future? You mean your future I'm trying to provide for you Provide for me? By stealing my identity? It wasn't stealing, I just borrowed it Borrowed it? Without my permission? I can explain No, you can't. I need space",
+    "You're being dramatic Dramatic? You lied to me I was trying to help us Help us? By ruining my credit? It's just a number, it'll bounce back Just a number? You have no idea Maybe I do, maybe I don't You're enjoying this, aren't you? I'm just trying to move forward Without me, I guess"
   ],
-  "last_line": "No, you can't. I need space"
+  "last_line": "Without me, I guess"
 }
