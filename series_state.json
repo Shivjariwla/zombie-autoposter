@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Boss Demands Employee's Free Time On Weekends",
+  "pillar": "Workplace Disrespect & Quiet Standing-Up-For-Yourself Saga",
+  "setting": "office",
+  "role_a": "Boss",
+  "role_b": "Him",
+  "gen_a": "M",
+  "gen_b": "M",
+  "voice_pair": [
+    "am_fenrir",
+    "am_michael"
+  ],
+  "theme": {
+    "wall": "#F0F7F4",
+    "floor": "#DCEAE4",
+    "accent_a": "#BE123C",
+    "accent_b": "#1D4ED8"
+  },
+  "caption_hook": "Standing up to unfair demands",
+  "current_part": 1,
+  "total_parts": 3,
+  "history_scripts": [
+    "I need you to work Saturdays But I've got family plans... Those can wait, this can't You've done this before, it's not fair Life's not fair, deal with it Honestly, that's really harsh... Harsh? You're just lazy Look, I've had enough... What are you doing? I'm taking a stand, finally"
+  ],
+  "last_line": "I'm taking a stand, finally"
 }
