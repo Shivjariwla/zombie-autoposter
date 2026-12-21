@@ -18,10 +18,11 @@
     "accent_b": "#059669"
   },
   "caption_hook": "Caught in a lie",
-  "current_part": 1,
+  "current_part": 2,
   "total_parts": 3,
   "history_scripts": [
-    "I'm just being honest, you're a bit older... You told them I'm 25, I'm 30... It's just a number, don't be so sensitive... You're reducing my age to make yourself look better... I'm just trying to fit in, okay? Fit in? By lying about me? You're overreacting, it's not a big deal... Actually, it is - and I'm done with this conversation... Wait, where are you going? To post my real age online, and see how you like it..."
+    "I'm just being honest, you're a bit older... You told them I'm 25, I'm 30... It's just a number, don't be so sensitive... You're reducing my age to make yourself look better... I'm just trying to fit in, okay? Fit in? By lying about me? You're overreacting, it's not a big deal... Actually, it is - and I'm done with this conversation... Wait, where are you going? To post my real age online, and see how you like it...",
+    "No, don't post that! Why not, it's the truth They'll think I'm a liar You are a liar Stop being dramatic I'm just being honest You actually posted it Now we're even My friends are messaging me Maybe you should answer them"
   ],
-  "last_line": "To post my real age online, and see how you like it..."
+  "last_line": "Maybe you should answer them"
 }
