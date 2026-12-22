@@ -1,28 +1,3 @@
 {
-  "active": true,
-  "topic": "Boyfriend Lies About Girlfriend's Age Online",
-  "pillar": "Dating, Loyalty & Modern Relationship Heartbreak/Karma",
-  "setting": "restaurant",
-  "role_a": "Him",
-  "role_b": "Her",
-  "gen_a": "M",
-  "gen_b": "F",
-  "voice_pair": [
-    "am_michael",
-    "af_nicole"
-  ],
-  "theme": {
-    "wall": "#F3F0FA",
-    "floor": "#E2DCF2",
-    "accent_a": "#7C3AED",
-    "accent_b": "#059669"
-  },
-  "caption_hook": "Caught in a lie",
-  "current_part": 2,
-  "total_parts": 3,
-  "history_scripts": [
-    "I'm just being honest, you're a bit older... You told them I'm 25, I'm 30... It's just a number, don't be so sensitive... You're reducing my age to make yourself look better... I'm just trying to fit in, okay? Fit in? By lying about me? You're overreacting, it's not a big deal... Actually, it is - and I'm done with this conversation... Wait, where are you going? To post my real age online, and see how you like it...",
-    "No, don't post that! Why not, it's the truth They'll think I'm a liar You are a liar Stop being dramatic I'm just being honest You actually posted it Now we're even My friends are messaging me Maybe you should answer them"
-  ],
-  "last_line": "Maybe you should answer them"
+  "active": false
 }
