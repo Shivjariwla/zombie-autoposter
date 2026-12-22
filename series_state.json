@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Roommate Exploits Friend's Generosity Repeatedly",
+  "pillar": "Family, Roommate & Neighbor Boundaries",
+  "setting": "living_room",
+  "role_a": "Roomie",
+  "role_b": "Me",
+  "gen_a": "F",
+  "gen_b": "M",
+  "voice_pair": [
+    "af_heart",
+    "am_fenrir"
+  ],
+  "theme": {
+    "wall": "#F3F0FA",
+    "floor": "#E2DCF2",
+    "accent_a": "#7C3AED",
+    "accent_b": "#059669"
+  },
+  "caption_hook": "Toxic Roommate Exposed",
+  "current_part": 1,
+  "total_parts": 3,
+  "history_scripts": [
+    "I'm just really struggling financially... You're always struggling, yet I pay all the bills... You're so uptight, can't you just help out? Honestly, I'm tired of being taken for granted... Oh, so now you're too good for me? No, I just want some respect and fairness... You're kicking me out? No, I'm just taking back my space... and my wallet Wait, what's that letter on the counter? It's an eviction notice..."
+  ],
+  "last_line": "It's an eviction notice..."
 }
