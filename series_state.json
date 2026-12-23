@@ -18,10 +18,11 @@
     "accent_b": "#059669"
   },
   "caption_hook": "Toxic Roommate Exposed",
-  "current_part": 1,
+  "current_part": 2,
   "total_parts": 3,
   "history_scripts": [
-    "I'm just really struggling financially... You're always struggling, yet I pay all the bills... You're so uptight, can't you just help out? Honestly, I'm tired of being taken for granted... Oh, so now you're too good for me? No, I just want some respect and fairness... You're kicking me out? No, I'm just taking back my space... and my wallet Wait, what's that letter on the counter? It's an eviction notice..."
+    "I'm just really struggling financially... You're always struggling, yet I pay all the bills... You're so uptight, can't you just help out? Honestly, I'm tired of being taken for granted... Oh, so now you're too good for me? No, I just want some respect and fairness... You're kicking me out? No, I'm just taking back my space... and my wallet Wait, what's that letter on the counter? It's an eviction notice...",
+    "You can't be serious! I'm dead serious, I need space You'll regret this, I'm your best option I'd rather be alone than disrespected Fine, but you owe me for last month You mean the month you didn't pay rent? That was one mistake, don't be petty Mistake? You've been taking advantage of me Whatever, I'm out of here, you'll see Wait, what about all my stuff you borrowed?"
   ],
-  "last_line": "It's an eviction notice..."
+  "last_line": "Wait, what about all my stuff you borrowed?"
 }
