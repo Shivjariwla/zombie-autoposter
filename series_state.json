@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Roommate Exploits Friend's Laundry Services",
+  "pillar": "Family, Roommate & Neighbor Boundaries",
+  "setting": "living_room",
+  "role_a": "Him",
+  "role_b": "Her",
+  "gen_a": "M",
+  "gen_b": "F",
+  "voice_pair": [
+    "am_michael",
+    "af_nicole"
+  ],
+  "theme": {
+    "wall": "#F0F7F4",
+    "floor": "#DCEAE4",
+    "accent_a": "#BE123C",
+    "accent_b": "#1D4ED8"
+  },
+  "caption_hook": "Doing Your Chores Too",
+  "current_part": 1,
+  "total_parts": 3,
+  "history_scripts": [
+    "I'm just really busy, can you do my laundry? You've been saying that for weeks... What's the big deal, it's just laundry? Honestly, it's getting old... You're not my mom, stop complaining I'm not complaining, I'm stating facts Look, just do it, okay? No, I won't - you can do your own laundry from now on Wait, what? You're kidding, right? Not kidding - I'm done being taken for granted"
+  ],
+  "last_line": "Not kidding - I'm done being taken for granted"
 }
