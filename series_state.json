@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Boyfriend Exploits Girlfriend's Social Media Fame",
+  "pillar": "Dating, Loyalty & Modern Relationship Heartbreak/Karma",
+  "setting": "restaurant",
+  "role_a": "Him",
+  "role_b": "Her",
+  "gen_a": "M",
+  "gen_b": "F",
+  "voice_pair": [
+    "am_michael",
+    "af_heart"
+  ],
+  "theme": {
+    "wall": "#F0F7F4",
+    "floor": "#DCEAE4",
+    "accent_a": "#BE123C",
+    "accent_b": "#1D4ED8"
+  },
+  "caption_hook": "Famous on socials but hidden",
+  "current_part": 1,
+  "total_parts": 5,
+  "history_scripts": [
+    "You're so popular online, it's crazy Then why don't you post us together? Oh, I don't know... I just don't like the attention Save it, I've seen your stories with other girls Those mean nothing, you're being paranoid Nothing? You've been talking to my 'friend' behind my back She's just a friend, don't be jealous I'm not jealous, I'm done Wait, what's going on? You'll see, just wait and see"
+  ],
+  "last_line": "You'll see, just wait and see"
 }
