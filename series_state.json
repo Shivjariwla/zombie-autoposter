@@ -1,3 +1,27 @@
 {
-  "active": false
+  "active": true,
+  "topic": "Roommate Exploits Friend's Generous Nature Repeatedly",
+  "pillar": "Family, Roommate & Neighbor Boundaries",
+  "setting": "living_room",
+  "role_a": "Roomie",
+  "role_b": "Him",
+  "gen_a": "M",
+  "gen_b": "M",
+  "voice_pair": [
+    "am_adam",
+    "am_fenrir"
+  ],
+  "theme": {
+    "wall": "#FDF6EC",
+    "floor": "#EDE0CE",
+    "accent_a": "#D97706",
+    "accent_b": "#0F766E"
+  },
+  "caption_hook": "When kindness is a weakness",
+  "current_part": 1,
+  "total_parts": 3,
+  "history_scripts": [
+    "I'm crashing at your place, cool? Again? You've been here for months... What's the big deal, I'm helping with chores Honestly, you're not... and I'm getting tired Tired of what, exactly? Of being taken for granted, that's what Whoa, where's this coming from? From me, finally speaking up... and it's not over Wait, what do you mean? You'll see, just you wait"
+  ],
+  "last_line": "You'll see, just you wait"
 }
